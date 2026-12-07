@@ -1,4 +1,4 @@
-﻿package br.edu.restaurante.model.cliente;
+package br.edu.restaurante.model.cliente;
 
 public class Endereco {
     private String logradouro, numero, bairro, cep;

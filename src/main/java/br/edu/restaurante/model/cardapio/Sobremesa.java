@@ -1,4 +1,4 @@
-﻿package br.edu.restaurante.model.cardapio;
+package br.edu.restaurante.model.cardapio;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 public class Sobremesa extends CardapioItem {

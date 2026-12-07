@@ -1,4 +1,4 @@
-﻿package br.edu.restaurante.model.cardapio;
+package br.edu.restaurante.model.cardapio;
 
 public enum StatusItem {
     DISPONIVEL,

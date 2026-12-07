@@ -1,4 +1,4 @@
-﻿package br.edu.restaurante.model.cliente;
+package br.edu.restaurante.model.cliente;
 
 import java.time.LocalDate;
 import java.time.Period;

@@ -1,4 +1,4 @@
-﻿package br.edu.restaurante.exception;
+package br.edu.restaurante.exception;
 
 public abstract class RegraNegocioException extends Exception {
     private final String mensagemUsuario;

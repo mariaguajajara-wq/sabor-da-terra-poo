@@ -1,4 +1,4 @@
-﻿package br.edu.restaurante.model.cardapio;
+package br.edu.restaurante.model.cardapio;
 import java.math.BigDecimal;
 public class Bebida extends CardapioItem {
     private int volumeMl;

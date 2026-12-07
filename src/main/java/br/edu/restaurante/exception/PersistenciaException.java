@@ -1,4 +1,4 @@
-﻿package br.edu.restaurante.exception;
+package br.edu.restaurante.exception;
 
 public class PersistenciaException extends RuntimeException {
     private final String detalheTecnico;

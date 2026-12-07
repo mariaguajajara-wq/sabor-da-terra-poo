@@ -1,4 +1,4 @@
-﻿package br.edu.restaurante.model.cupom;
+package br.edu.restaurante.model.cupom;
 
 import br.edu.restaurante.model.cardapio.CategoriaItem;
 import br.edu.restaurante.model.pedido.Pedido;
